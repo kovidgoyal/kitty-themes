@@ -2110,56 +2110,104 @@
     },
     {
         "author": "navarasu",
-        "blurb": "The dark style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Dark_Classic.conf",
-        "is_dark": true,
-        "license": "MIT",
-        "name": "One Dark Classic",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
         "blurb": "The cool style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Dark_Cool.conf",
+        "file": "themes/One_Dark_Classic_Cool.conf",
         "is_dark": true,
         "license": "MIT",
-        "name": "One Dark Cool",
+        "name": "One Dark Classic - Cool",
         "num_settings": 30
     },
     {
         "author": "navarasu",
-        "blurb": "The deep style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Dark_Deep.conf",
-        "is_dark": true,
+        "blurb": "The light cool style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Cool_Light.conf",
         "license": "MIT",
-        "name": "One Dark Deep",
+        "name": "One Dark Classic - Cool Light",
         "num_settings": 30
     },
     {
         "author": "navarasu",
-        "blurb": "The warm style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Dark_Warm.conf",
+        "blurb": "The dark style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Dark.conf",
         "is_dark": true,
         "license": "MIT",
-        "name": "One Dark Warm",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The warmer style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Dark_Warmer.conf",
-        "is_dark": true,
-        "license": "MIT",
-        "name": "One Dark Warmer",
+        "name": "One Dark Classic - Dark",
         "num_settings": 30
     },
     {
         "author": "navarasu",
         "blurb": "The darker style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Darker.conf",
+        "file": "themes/One_Dark_Classic_Darker.conf",
         "is_dark": true,
         "license": "MIT",
-        "name": "One Darker",
+        "name": "One Dark Classic - Darker",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The light darker style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Darker_Light.conf",
+        "license": "MIT",
+        "name": "One Dark Classic - Darker Light",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The deep style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Deep.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "One Dark Classic - Deep",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The light deep style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Deep_Light.conf",
+        "license": "MIT",
+        "name": "One Dark Classic - Deep Light",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The light style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Light.conf",
+        "license": "MIT",
+        "name": "One Dark Classic - Light",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The warm style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Warm.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "One Dark Classic - Warm",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The light warm style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Warm_Light.conf",
+        "license": "MIT",
+        "name": "One Dark Classic - Warm Light",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The warmer style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Warmer.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "One Dark Classic - Warmer",
+        "num_settings": 30
+    },
+    {
+        "author": "navarasu",
+        "blurb": "The light warmer style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
+        "file": "themes/One_Dark_Classic_Warmer_Light.conf",
+        "license": "MIT",
+        "name": "One Dark Classic - Warmer Light",
         "num_settings": 30
     },
     {
@@ -2180,54 +2228,6 @@
         "name": "One Half Light",
         "num_settings": 21,
         "upstream": "https://raw.githubusercontent.com/sonph/onehalf/master/kitty/onehalf-light.conf"
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Classic.conf",
-        "license": "MIT",
-        "name": "One Light Classic",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light cool style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Cool.conf",
-        "license": "MIT",
-        "name": "One Light Cool",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light darker style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Darker.conf",
-        "license": "MIT",
-        "name": "One Light Darker",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light deep style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Deep.conf",
-        "license": "MIT",
-        "name": "One Light Deep",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light warm style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Warm.conf",
-        "license": "MIT",
-        "name": "One Light Warm",
-        "num_settings": 30
-    },
-    {
-        "author": "navarasu",
-        "blurb": "The light warmer style of onedark.nvim, a dark and light colorscheme for Neovim written in Lua, based on Atom's One Dark and Light theme. https://github.com/navarasu/onedark.nvim",
-        "file": "themes/One_Light_Warmer.conf",
-        "license": "MIT",
-        "name": "One Light Warmer",
-        "num_settings": 30
     },
     {
         "author": "VictorPL (https://github.com/VictorPLopes)",
