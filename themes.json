@@ -794,6 +794,14 @@
         "num_settings": 25
     },
     {
+        "author": "Chirag Singhal (https://github.com/chirag127)",
+        "blurb": "A light high-contrast theme on a warm paper background (#FAF7F0, text #1A1713). Every ANSI colour is 7:1 or better on the background. Source: https://github.com/chirag127/clear-paper",
+        "file": "themes/Clear_Paper.conf",
+        "license": "MIT",
+        "name": "Clear Paper",
+        "num_settings": 34
+    },
+    {
         "author": "Sonja Leaf, Clockwork",
         "blurb": "A dark, Monokai-descended theme on a warm near-black, built on clockwork.com's #FFCC00 gold.",
         "file": "themes/Clockwork_Gold.conf",
