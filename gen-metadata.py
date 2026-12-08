@@ -28,6 +28,7 @@ LICENSE_RENAMES = {
     "MIT license - https://www.mit.edu/~amini/LICENSE.md": "MIT",
     "MIT, I prefer credit (and money) to none, but I won't sue": "MIT",
     "Apache-2.0": "Apache-2.0",
+    "CC-BY-4.0": "CC-BY-4.0",
 }
 
 
