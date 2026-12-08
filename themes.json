@@ -829,6 +829,16 @@
         "num_settings": 39
     },
     {
+        "author": "Gallery Zero",
+        "blurb": "A butler collapsing at a crowded table. The black floor with its lilac scumble becomes a plum ground, the pale scraped wall becomes the text, and salmon flesh and the green bottle run at full strength. After The Fallen Butler, 2009, at MoMA. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#condo-the-fallen-butler",
+        "file": "themes/Condo_The_Fallen_Butler.conf",
+        "is_dark": true,
+        "license": "CC-BY-4.0",
+        "name": "Condo \u2014 The Fallen Butler",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Condo%20%E2%80%94%20The%20Fallen%20Butler.conf"
+    },
+    {
         "author": "Aaron Hall",
         "blurb": "ANSI term colors picked with OKHSL maximizing difference in color subject to constant perceptual luminosity so that all colors are readable on dark screens even against transparency yet gentle on the eyes in dark environments.  for colors (starting with red at 30 degrees) luminosity is .4, .6 (bright) .5 for white(gray), .7 bright white (light gray) 0 for black and .3 for bright black For transparency I find these work ok:  background_opacity 0.7 dynamic_background_opacity yes",
         "file": "themes/Constant_Perceptual_Luminosity_dark.conf",
@@ -933,12 +943,30 @@
         "upstream": "https://github.com/EdenEast/nightfox.nvim/blob/main/extra/dayfox/kitty.conf"
     },
     {
+        "author": "Gallery Zero",
+        "blurb": "Gold leaf, edge to edge. The gold is the ground, darkened a little so pale gold can be read as text, and every slot is a step from amber to cream. Its colours render unadjusted at 3.5:1 or better. After Pir\u00e1mide D, 2004. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#de-amaral-piramide-d",
+        "file": "themes/De_Amaral_Piramide_D.conf",
+        "license": "CC-BY-4.0",
+        "name": "De Amaral \u2014 Pir\u00e1mide D",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/De%20Amaral%20%E2%80%94%20Pir%C3%A1mide%20D.conf"
+    },
+    {
         "author": "Kovid Goyal",
         "blurb": "This theme uses all default settings from kitty.  Use it to easily restore defaults.",
         "file": "themes/default.conf",
         "is_dark": true,
         "license": "GPL-3.0",
         "name": "Default"
+    },
+    {
+        "author": "Gallery Zero",
+        "blurb": "A grain elevator raised to the scale of a pyramid, crossed by rays of light. The white of the silos is the ground, and brick orange, amber and two sky blues are set on it at full strength. After My Egypt, 1927, at the Whitney. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#demuth-my-egypt",
+        "file": "themes/Demuth_My_Egypt.conf",
+        "license": "CC-BY-4.0",
+        "name": "Demuth \u2014 My Egypt",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Demuth%20%E2%80%94%20My%20Egypt.conf"
     },
     {
         "file": "themes/Desert.conf",
@@ -1950,6 +1978,16 @@
         "num_settings": 25
     },
     {
+        "author": "Gallery Zero",
+        "blurb": "The painting that named a movement, before the sun burned through. After Impression, Sunrise, 1872. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#monet-brume",
+        "file": "themes/Monet_Brume.conf",
+        "is_dark": true,
+        "license": "CC-BY-4.0",
+        "name": "Monet \u2014 Brume",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Monet%20%E2%80%94%20Brume.conf"
+    },
+    {
         "blurb": "A port of the Monoindustrial theme from TextMate",
         "file": "themes/Monoindustrial.conf",
         "is_dark": true,
@@ -2306,6 +2344,16 @@
         "num_settings": 25
     },
     {
+        "author": "Gallery Zero",
+        "blurb": "A red path snakes up from the lower darkness toward a golden lotus and a bejeweled swan. Indigo night, lit from within. After Ahmi in Egypt, 1931. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#pelton-ahmi-in-egypt",
+        "file": "themes/Pelton_Ahmi_in_Egypt.conf",
+        "is_dark": true,
+        "license": "CC-BY-4.0",
+        "name": "Pelton \u2014 Ahmi in Egypt",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Pelton%20%E2%80%94%20Ahmi%20in%20Egypt.conf"
+    },
+    {
         "file": "themes/PencilDark.conf",
         "is_dark": true,
         "name": "Pencil Dark",
@@ -2477,6 +2525,15 @@
         "upstream": "https://github.com/BrokenSideViewMirror/themes-lair/blob/main/themes/Retrowave/retrowave-light.conf"
     },
     {
+        "author": "Gallery Zero",
+        "blurb": "A pink-red and a vermilion at the same lightness, flickering against each other, cut by navy curves. The pink is the ground and the navy is the text. After Red with Red 1, 2007. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#riley-red-with-red-1",
+        "file": "themes/Riley_Red_with_Red_1.conf",
+        "license": "CC-BY-4.0",
+        "name": "Riley \u2014 Red with Red 1",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Riley%20%E2%80%94%20Red%20with%20Red%201.conf"
+    },
+    {
         "file": "themes/Rippedcasts.conf",
         "is_dark": true,
         "name": "Rippedcasts",
@@ -2510,6 +2567,16 @@
         "name": "Ros\u00e9 Pine Moon",
         "num_settings": 27,
         "upstream": "https://github.com/rose-pine/kitty/blob/main/dist/rose-pine-moon.conf"
+    },
+    {
+        "author": "Gallery Zero",
+        "blurb": "Four dark bands on a red field. The ground is the wide red-brown band; the slots step from that brown up to the bright red of the border, with one warm grey from the black band. After Four Darks in Red, 1958, at the Whitney Museum. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#rothko-four-darks-in-red",
+        "file": "themes/Rothko_Four_Darks_in_Red.conf",
+        "is_dark": true,
+        "license": "CC-BY-4.0",
+        "name": "Rothko \u2014 Four Darks in Red",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Rothko%20%E2%80%94%20Four%20Darks%20in%20Red.conf"
     },
     {
         "file": "themes/Royal.conf",
@@ -2959,6 +3026,16 @@
         "license": "GPL-3.0",
         "name": "T-Money",
         "upstream": "https://github.com/Tytanium654/kitty-themes-tmoney/new/master/themes"
+    },
+    {
+        "author": "Gallery Zero",
+        "blurb": "Two hundred bulbs in nine colors, worn like a second skin. The circuit that started everything. After Electric Dress (Denkifuku), 1956. Part of Gallery Zero (56 painter-inspired terminal themes): https://bigcactuslabs.github.io/gallery-zero/#tanaka-electric-dress",
+        "file": "themes/Tanaka_Electric_Dress.conf",
+        "is_dark": true,
+        "license": "CC-BY-4.0",
+        "name": "Tanaka \u2014 Electric Dress",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/BigCactusLabs/gallery-zero/main/terminals/kitty/Tanaka%20%E2%80%94%20Electric%20Dress.conf"
     },
     {
         "file": "themes/Tango_Dark.conf",
