@@ -1924,6 +1924,139 @@
         "upstream": "https://raw.githubusercontent.com/pivattogui/min-dark-kitty/main/kitty.conf"
     },
     {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.nvim's miniblue: a base16 palette generated with mini.base16 and the mini_palette generator.",
+        "file": "themes/Mini_Blue.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Blue",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniblue.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.nvim's miniblue: a base16 palette generated with mini.base16 and the mini_palette generator. Light variant.",
+        "file": "themes/Mini_Blue_Light.conf",
+        "license": "MIT",
+        "name": "Mini Blue Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniblue.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.nvim's minicyan: a base16 palette generated with mini.base16 and the mini_palette generator.",
+        "file": "themes/Mini_Cyan.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Cyan",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minicyan.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.nvim's minicyan: a base16 palette generated with mini.base16 and the mini_palette generator. Light variant.",
+        "file": "themes/Mini_Cyan_Light.conf",
+        "license": "MIT",
+        "name": "Mini Cyan Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minicyan.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minischeme: a blue-yellow main scheme built from perceptually uniform OKLch colors.",
+        "file": "themes/Mini_Hues.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Hues",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minischeme.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' miniautumn: a cooling autumn palette with purple background.",
+        "file": "themes/Mini_Hues_Autumn.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Hues Autumn",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniautumn.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' miniautumn: a cooling autumn palette with purple background. Light variant.",
+        "file": "themes/Mini_Hues_Autumn_Light.conf",
+        "license": "MIT",
+        "name": "Mini Hues Autumn Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniautumn.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minischeme: a blue-yellow main scheme built from perceptually uniform OKLch colors. Light variant.",
+        "file": "themes/Mini_Hues_Light.conf",
+        "license": "MIT",
+        "name": "Mini Hues Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minischeme.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minispring: a blooming spring palette with green background.",
+        "file": "themes/Mini_Hues_Spring.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Hues Spring",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minispring.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minispring: a blooming spring palette with green background. Light variant.",
+        "file": "themes/Mini_Hues_Spring_Light.conf",
+        "license": "MIT",
+        "name": "Mini Hues Spring Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minispring.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minisummer: a hot summer palette with brown-yellow background.",
+        "file": "themes/Mini_Hues_Summer.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Hues Summer",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minisummer.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' minisummer: a hot summer palette with brown-yellow background. Light variant.",
+        "file": "themes/Mini_Hues_Summer_Light.conf",
+        "license": "MIT",
+        "name": "Mini Hues Summer Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/minisummer.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' miniwinter: an icy winter palette with azure background.",
+        "file": "themes/Mini_Hues_Winter.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Mini Hues Winter",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniwinter.lua"
+    },
+    {
+        "author": "Evgeni Chasnovski (palette)",
+        "blurb": "Kitty port of mini.hues' miniwinter: an icy winter palette with azure background. Light variant.",
+        "file": "themes/Mini_Hues_Winter_Light.conf",
+        "license": "MIT",
+        "name": "Mini Hues Winter Light",
+        "num_settings": 33,
+        "upstream": "https://github.com/nvim-mini/mini.nvim/blob/main/colors/miniwinter.lua"
+    },
+    {
         "author": "Anupam Srivastava",
         "blurb": "A mixtures of different themes that work well with powerlevel10k",
         "file": "themes/mishran.conf",
