@@ -1753,6 +1753,17 @@
         "num_settings": 28
     },
     {
+        "file": "themes/Karawang_Pakisjaya.conf",
+        "name": "Karawang Pakisjaya",
+        "num_settings": 29
+    },
+    {
+        "file": "themes/Karawang_Sanggabuana.conf",
+        "is_dark": true,
+        "name": "Karawang Sanggabuana",
+        "num_settings": 29
+    },
+    {
         "file": "themes/Kibble.conf",
         "is_dark": true,
         "name": "Kibble",
