@@ -2181,6 +2181,25 @@
         "num_settings": 25
     },
     {
+        "author": "NOTT (https://github.com/nott-theme)",
+        "blurb": "The light variant of NOTT theme, on a white background. Its dark twin is NOTT N\u00f3tt. Source: https://github.com/nott-theme/kitty",
+        "file": "themes/NOTT_Dagr.conf",
+        "license": "MIT",
+        "name": "NOTT Dagr",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/nott-theme/kitty/main/dagr.conf"
+    },
+    {
+        "author": "NOTT (https://github.com/nott-theme)",
+        "blurb": "The dark variant of NOTT theme, on a near-black #151517 background. Its light twin is NOTT Dagr. Source: https://github.com/nott-theme/kitty",
+        "file": "themes/NOTT_Nott.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "NOTT N\u00f3tt",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/nott-theme/kitty/main/nott.conf"
+    },
+    {
         "file": "themes/Neopolitan.conf",
         "is_dark": true,
         "name": "Neopolitan",
