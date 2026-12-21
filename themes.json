@@ -3538,6 +3538,23 @@
     },
     {
         "author": "Zenky",
+        "blurb": "Yotei Ghost, inspired by golden ginkgo leaves, black ink and crimson.",
+        "file": "themes/Yotei_Ghost.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Yotei Ghost",
+        "num_settings": 31
+    },
+    {
+        "author": "Zenky",
+        "blurb": "Yotei Ghost Light, inspired by golden ginkgo leaves and black ink on white paper.",
+        "file": "themes/Yotei_Ghost_Light.conf",
+        "license": "MIT",
+        "name": "Yotei Ghost Light",
+        "num_settings": 31
+    },
+    {
+        "author": "Zenky",
         "blurb": "Yotei Midnight, inspired by a purple-red sky at dawn.",
         "file": "themes/Yotei_Midnight.conf",
         "is_dark": true,
