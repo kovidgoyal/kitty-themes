@@ -2200,6 +2200,16 @@
         "upstream": "https://raw.githubusercontent.com/nott-theme/kitty/main/nott.conf"
     },
     {
+        "author": "NOTT (https://github.com/nott-theme)",
+        "blurb": "The graphite variant of NOTT theme, on a #242424 background. The twilight between NOTT N\u00f3tt and NOTT Dagr. Source: https://github.com/nott-theme/kitty",
+        "file": "themes/NOTT_Rokkr.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "NOTT R\u00f6kkr",
+        "num_settings": 22,
+        "upstream": "https://raw.githubusercontent.com/nott-theme/kitty/main/rokkr.conf"
+    },
+    {
         "file": "themes/Neopolitan.conf",
         "is_dark": true,
         "name": "Neopolitan",
