@@ -2450,13 +2450,13 @@
     },
     {
         "author": "VictorPL (https://github.com/VictorPLopes)",
-        "blurb": "Kitty theme inspired by Binaryify's One Dark Pro theme for Visual Studio Code.",
+        "blurb": "Kitty theme inspired by Binaryify's OneDark-Pro theme for Visual Studio Code.",
         "file": "themes/OneDark-Pro.conf",
         "is_dark": true,
         "license": "MIT",
         "name": "OneDark-Pro",
         "num_settings": 27,
-        "upstream": "https://github.com/VictorPLopes/OneDark-Pro-Kitty-Terminal/blob/main/kitty-themes/OneDark-Pro.conf"
+        "upstream": "https://github.com/VictorPLopes/OneDark-Pro-Terminal/blob/main/kitty/OneDark-Pro.conf"
     },
     {
         "author": "Charles Kellogg",
