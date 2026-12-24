@@ -1770,6 +1770,82 @@
         "num_settings": 25
     },
     {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Brass, dark.",
+        "file": "themes/Knurl_Brass_Dark.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Knurl Brass Dark",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Brass_Dark.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Brass, light.",
+        "file": "themes/Knurl_Brass_Light.conf",
+        "license": "MIT",
+        "name": "Knurl Brass Light",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Brass_Light.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Enamel, dark.",
+        "file": "themes/Knurl_Enamel_Dark.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Knurl Enamel Dark",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Enamel_Dark.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Enamel, light.",
+        "file": "themes/Knurl_Enamel_Light.conf",
+        "license": "MIT",
+        "name": "Knurl Enamel Light",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Enamel_Light.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Patina, dark.",
+        "file": "themes/Knurl_Patina_Dark.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Knurl Patina Dark",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Patina_Dark.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Patina, light.",
+        "file": "themes/Knurl_Patina_Light.conf",
+        "license": "MIT",
+        "name": "Knurl Patina Light",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Patina_Light.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Poster, dark.",
+        "file": "themes/Knurl_Poster_Dark.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Knurl Poster Dark",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Poster_Dark.conf"
+    },
+    {
+        "author": "campfireshuffle",
+        "blurb": "Mid-century modernism for the working desk. Poster, light.",
+        "file": "themes/Knurl_Poster_Light.conf",
+        "license": "MIT",
+        "name": "Knurl Poster Light",
+        "num_settings": 31,
+        "upstream": "https://raw.githubusercontent.com/knurl-theme/kitty/main/themes/Knurl_Poster_Light.conf"
+    },
+    {
         "author": "Chuck",
         "blurb": "A mellow forest village light theme with amber text on meadow green - no red, only gold",
         "file": "themes/Kokiri.conf",
