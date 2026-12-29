@@ -1263,6 +1263,15 @@
         "num_settings": 25
     },
     {
+        "author": "smd",
+        "blurb": "Mad Max. Scorched earth, sand text, nitrous orange, rust and fire, chrome teal nights, chalk white.",
+        "file": "themes/Fury_Road.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Fury Road",
+        "num_settings": 39
+    },
+    {
         "file": "themes/Galaxy.conf",
         "is_dark": true,
         "name": "Galaxy",
