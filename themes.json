@@ -1245,6 +1245,25 @@
         "num_settings": 25
     },
     {
+        "author": "Flynt Theme",
+        "blurb": "Warm tones. Zero visual noise.",
+        "file": "themes/Flynt_Dark.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Flynt Dark",
+        "num_settings": 37,
+        "upstream": "https://github.com/flynt-theme/flynt-kitty"
+    },
+    {
+        "author": "Flynt Theme",
+        "blurb": "Warm tones. Zero visual noise.",
+        "file": "themes/Flynt_Light.conf",
+        "license": "MIT",
+        "name": "Flynt Light",
+        "num_settings": 37,
+        "upstream": "https://github.com/flynt-theme/flynt-kitty"
+    },
+    {
         "file": "themes/ForestNight.conf",
         "is_dark": true,
         "name": "Forest Night",
