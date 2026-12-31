@@ -2563,6 +2563,25 @@
         "upstream": "https://github.com/VictorPLopes/OneDark-Pro-Terminal/blob/main/kitty/OneDark-Pro.conf"
     },
     {
+        "author": "Vinicius Pessonio de Oliveira",
+        "blurb": "Soft cartoon colours, light variant",
+        "file": "themes/Ophelia_Matinee.conf",
+        "license": "MIT",
+        "name": "Ophelia Matinee",
+        "num_settings": 29,
+        "upstream": "https://raw.githubusercontent.com/vnzoliveira/ophelia/main/kitty/ophelia-matinee.conf"
+    },
+    {
+        "author": "Vinicius Pessonio de Oliveira",
+        "blurb": "Soft cartoon colours, dark variant",
+        "file": "themes/Ophelia_Midnight.conf",
+        "is_dark": true,
+        "license": "MIT",
+        "name": "Ophelia Midnight",
+        "num_settings": 29,
+        "upstream": "https://raw.githubusercontent.com/vnzoliveira/ophelia/main/kitty/ophelia-midnight.conf"
+    },
+    {
         "author": "Charles Kellogg",
         "blurb": "Based on the Osaka Jade theme for Omarchy (https://github.com/Justikun/omarchy-osaka-jade-theme)",
         "file": "themes/osaka-jade.conf",
